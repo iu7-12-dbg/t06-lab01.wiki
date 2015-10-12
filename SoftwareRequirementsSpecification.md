@@ -12,7 +12,7 @@
 [2.1 Общий вгляд на продукт](SoftwareRequirementsSpecification#21-Общий-вгляд-на-продукт)<br>
 [2.2 Особенности продукта](SoftwareRequirementsSpecification#22-Особенности-продукта)<br>
 [2.3 Классы и характеристики пользователей](SoftwareRequirementsSpecification#23-Классы-и-характеристики-пользователей)<br>
-[2.4 Опреационная среда](wiki/SoftwareRequirementsSpecification#24-Опреационная-среда)<br>
+[2.4 Опреационная среда](SoftwareRequirementsSpecification#24-Опреационная-среда)<br>
 [2.5 Ограничения дизайна и реализации](SoftwareRequirementsSpecification#25-Ограничения-дизайна-и-реализации)<br>
 [2.6 Документация для пользователей](2.6 Документация для пользователей)<br>
 [2.7 Предположения и зависимости](SoftwareRequirementsSpecification#27-Предположения-и-зависимости)<br>
