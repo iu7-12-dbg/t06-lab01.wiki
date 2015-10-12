@@ -14,7 +14,7 @@
 [2.3 Классы и характеристики пользователей](SoftwareRequirementsSpecification#23-Классы-и-характеристики-пользователей)<br>
 [2.4 Опреационная среда](SoftwareRequirementsSpecification#24-Опреационная-среда)<br>
 [2.5 Ограничения дизайна и реализации](SoftwareRequirementsSpecification#25-Ограничения-дизайна-и-реализации)<br>
-[2.6 Документация для пользователей](2.6 Документация для пользователей)<br>
+[2.6 Документация для пользователей](SoftwareRequirementsSpecification#26-Документация-для-пользователей)<br>
 [2.7 Предположения и зависимости](SoftwareRequirementsSpecification#27-Предположения-и-зависимости)<br>
 [**3. Функции системы**](SoftwareRequirementsSpecification#3-Функции-системы)<br>
 [3.SelectDictionary.1 Описание и приоритеты](SoftwareRequirementsSpecification#3selectdictionary1-Описание-и-приоритеты)<br>
